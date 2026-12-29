@@ -1,0 +1,298 @@
+{
+  "reuse": {
+    "slices": 236573,
+    "repeated_slices": 0,
+    "repeated_air": 0,
+    "repeated_radioml": 0
+  },
+  "labels": {
+    "-20": {
+      "typical_error_db": -0.028,
+      "within_db_95": 0.847,
+      "unexplained_power_percent": -0.08
+    },
+    "-18": {
+      "typical_error_db": -0.0,
+      "within_db_95": 0.743,
+      "unexplained_power_percent": 0.04
+    },
+    "-16": {
+      "typical_error_db": -0.004,
+      "within_db_95": 0.631,
+      "unexplained_power_percent": -0.03
+    },
+    "-14": {
+      "typical_error_db": -0.003,
+      "within_db_95": 0.474,
+      "unexplained_power_percent": -0.01
+    },
+    "-12": {
+      "typical_error_db": 0.004,
+      "within_db_95": 0.335,
+      "unexplained_power_percent": -0.0
+    },
+    "-10": {
+      "typical_error_db": -0.009,
+      "within_db_95": 0.264,
+      "unexplained_power_percent": -0.0
+    },
+    "-8": {
+      "typical_error_db": -0.008,
+      "within_db_95": 0.215,
+      "unexplained_power_percent": -0.04
+    },
+    "-6": {
+      "typical_error_db": 0.001,
+      "within_db_95": 0.184,
+      "unexplained_power_percent": 0.07
+    },
+    "-4": {
+      "typical_error_db": -0.003,
+      "within_db_95": 0.127,
+      "unexplained_power_percent": 0.02
+    },
+    "-2": {
+      "typical_error_db": -0.003,
+      "within_db_95": 0.095,
+      "unexplained_power_percent": -0.01
+    },
+    "0": {
+      "typical_error_db": -0.001,
+      "within_db_95": 0.078,
+      "unexplained_power_percent": 0.01
+    },
+    "2": {
+      "typical_error_db": -0.001,
+      "within_db_95": 0.066,
+      "unexplained_power_percent": 0.02
+    },
+    "4": {
+      "typical_error_db": -0.0,
+      "within_db_95": 0.054,
+      "unexplained_power_percent": -0.14
+    },
+    "6": {
+      "typical_error_db": 0.0,
+      "within_db_95": 0.038,
+      "unexplained_power_percent": -0.11
+    },
+    "8": {
+      "typical_error_db": 0.001,
+      "within_db_95": 0.033,
+      "unexplained_power_percent": 0.12
+    },
+    "10": {
+      "typical_error_db": 0.001,
+      "within_db_95": 0.026,
+      "unexplained_power_percent": 0.06
+    }
+  },
+  "cheat_test": {
+    "right": 0.5052,
+    "luck": 0.0079,
+    "slices": 16000
+  },
+  "ai_rounds": 207,
+  "first_exam": {
+    "simple": {
+      "false_alarms": 0.0084,
+      "caught": {
+        "-20": 0.0079,
+        "-18": 0.005,
+        "-16": 0.0072,
+        "-14": 0.0151,
+        "-12": 0.0158,
+        "-10": 0.0251,
+        "-8": 0.0575,
+        "-6": 0.12,
+        "-4": 0.3175,
+        "-2": 0.8125,
+        "0": 1.0,
+        "2": 1.0,
+        "4": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "10": 1.0
+      },
+      "caught_by_kind_at_-10": {
+        "128APSK": 0.0345,
+        "128QAM": 0.0172,
+        "16APSK": 0.0172,
+        "16PSK": 0.0,
+        "16QAM": 0.0172,
+        "256QAM": 0.0172,
+        "32APSK": 0.0172,
+        "32PSK": 0.0517,
+        "32QAM": 0.0172,
+        "4ASK": 0.0517,
+        "64APSK": 0.0517,
+        "64QAM": 0.0172,
+        "8ASK": 0.0345,
+        "8PSK": 0.0345,
+        "AM-DSB-SC": 0.0345,
+        "AM-DSB-WC": 0.0172,
+        "AM-SSB-SC": 0.0,
+        "AM-SSB-WC": 0.0345,
+        "BPSK": 0.0,
+        "FM": 0.0345,
+        "GMSK": 0.0172,
+        "OOK": 0.0345,
+        "OQPSK": 0.0,
+        "QPSK": 0.0517
+      }
+    },
+    "ai": {
+      "false_alarms": 0.0116,
+      "caught": {
+        "-20": 0.023,
+        "-18": 0.0532,
+        "-16": 0.1739,
+        "-14": 0.38,
+        "-12": 0.6839,
+        "-10": 0.898,
+        "-8": 0.9612,
+        "-6": 0.9907,
+        "-4": 0.995,
+        "-2": 0.9971,
+        "0": 0.9964,
+        "2": 1.0,
+        "4": 1.0,
+        "6": 1.0,
+        "8": 1.0,
+        "10": 1.0
+      },
+      "caught_by_kind_at_-10": {
+        "128APSK": 0.931,
+        "128QAM": 0.8103,
+        "16APSK": 0.9138,
+        "16PSK": 0.8793,
+        "16QAM": 0.8448,
+        "256QAM": 0.8621,
+        "32APSK": 0.8448,
+        "32PSK": 0.9138,
+        "32QAM": 0.8276,
+        "4ASK": 0.9828,
+        "64APSK": 0.9138,
+        "64QAM": 0.8448,
+        "8ASK": 0.9483,
+        "8PSK": 0.9138,
+        "AM-DSB-SC": 0.9828,
+        "AM-DSB-WC": 0.9828,
+        "AM-SSB-SC": 0.9828,
+        "AM-SSB-WC": 0.9828,
+        "BPSK": 0.7931,
+        "FM": 0.9655,
+        "GMSK": 0.8448,
+        "OOK": 0.9655,
+        "OQPSK": 0.8621,
+        "QPSK": 0.7586
+      }
+    },
+    "focused": {
+      "false_alarms": 0.01,
+      "caught": {
+        "-20": 0.0352,
+        "-18": 0.0991,
+        "-16": 0.227,
+        "-14": 0.4698,
+        "-12": 0.8096,
+        "-10": 0.9397,
+        "-8": 0.9828,
+        "-6": 0.9921,
+        "-4": 0.9957,
+        "-2": 0.9971,
+        "0": 0.9964,
+        "2": 0.9971,
+        "4": 0.9964,
+        "6": 0.9971,
+        "8": 0.9986,
+        "10": 0.9964
+      },
+      "caught_by_kind_at_-10": {
+        "128APSK": 0.931,
+        "128QAM": 0.931,
+        "16APSK": 0.9483,
+        "16PSK": 0.9655,
+        "16QAM": 0.9138,
+        "256QAM": 0.931,
+        "32APSK": 0.9655,
+        "32PSK": 0.931,
+        "32QAM": 0.8966,
+        "4ASK": 0.9483,
+        "64APSK": 0.9483,
+        "64QAM": 0.9138,
+        "8ASK": 0.8793,
+        "8PSK": 0.9828,
+        "AM-DSB-SC": 1.0,
+        "AM-DSB-WC": 1.0,
+        "AM-SSB-SC": 0.9655,
+        "AM-SSB-WC": 0.9828,
+        "BPSK": 0.8966,
+        "FM": 0.9655,
+        "GMSK": 0.9138,
+        "OOK": 0.9483,
+        "OQPSK": 0.9138,
+        "QPSK": 0.8793
+      }
+    }
+  },
+  "final_exam": {
+    "slices": {
+      "-15 to -10": 931,
+      "-10 to -5": 1000,
+      "-5 to 0": 1000,
+      "0 to 5": 1000,
+      "5 to 10": 1000
+    },
+    "recordings": {
+      "-15 to -10": 3,
+      "-10 to -5": 5,
+      "-5 to 0": 11,
+      "0 to 5": 20,
+      "5 to 10": 26
+    },
+    "simple": {
+      "false_alarms": [
+        0.002,
+        0.0241,
+        0.0087
+      ],
+      "caught": {
+        "-15 to -10": 0.015,
+        "-10 to -5": 0.338,
+        "-5 to 0": 0.9,
+        "0 to 5": 1.0,
+        "5 to 10": 1.0
+      }
+    },
+    "ai": {
+      "false_alarms": [
+        0.0123,
+        0.0087,
+        0.0108
+      ],
+      "caught": {
+        "-15 to -10": 0.9291,
+        "-10 to -5": 1.0,
+        "-5 to 0": 1.0,
+        "0 to 5": 1.0,
+        "5 to 10": 1.0
+      },
+      "false_alarms_if_line_not_reset": 0.2373
+    },
+    "focused": {
+      "false_alarms": [
+        0.0113,
+        0.0118,
+        0.0077
+      ],
+      "caught": {
+        "-15 to -10": 1.0,
+        "-10 to -5": 1.0,
+        "-5 to 0": 1.0,
+        "0 to 5": 1.0,
+        "5 to 10": 1.0
+      }
+    }
+  }
+}

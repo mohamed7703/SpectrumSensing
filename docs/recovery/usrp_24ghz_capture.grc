@@ -1,0 +1,139 @@
+options:
+  parameters:
+    id: usrp_24ghz_capture
+    title: 2.4 GHz USRP I/Q Capture
+    description: Single-channel raw I/Q recorder with spectrum, waterfall and time views.
+    generate_options: qt_gui
+    output_language: python
+    run: 'True'
+    run_options: prompt
+  states:
+    coordinate: [24, 24]
+    rotation: 0
+    state: enabled
+
+blocks:
+- name: center_freq
+  id: variable
+  parameters:
+    value: '2437e6'
+    comment: Pilot frequency in Hz. Set this to the lab transmitter frequency.
+  states: {coordinate: [256, 24], rotation: 0, state: enabled}
+- name: samp_rate
+  id: variable
+  parameters:
+    value: '2e6'
+    comment: Narrowband pilot rate in samples per second.
+  states: {coordinate: [448, 24], rotation: 0, state: enabled}
+- name: rx_gain
+  id: variable
+  parameters:
+    value: '10'
+    comment: Fixed gain in dB. Use the same value for both runs in a pair.
+  states: {coordinate: [640, 24], rotation: 0, state: enabled}
+- name: rx_antenna
+  id: variable
+  parameters:
+    value: '"RX2"'
+    comment: Select the RX port that matches the physical connection.
+  states: {coordinate: [832, 24], rotation: 0, state: enabled}
+- name: device_addr
+  id: variable
+  parameters:
+    value: '""'
+    comment: Auto-detect one USRP, or enter a UHD device address such as serial=1234567.
+  states: {coordinate: [1024, 24], rotation: 0, state: enabled}
+- name: capture_label
+  id: variable
+  parameters:
+    value: '"pilot"'
+    comment: Use pilot, p00_rx_terminated, p01_ota_target_off, or p01_ota_target_on.
+  states: {coordinate: [24, 144], rotation: 0, state: enabled}
+- name: capture_seconds
+  id: variable
+  parameters:
+    value: '5'
+    comment: Recording length at the configured sample rate.
+  states: {coordinate: [256, 144], rotation: 0, state: enabled}
+- name: output_dir
+  id: variable
+  parameters:
+    value: str(pathlib.Path.home())
+    comment: Set to an existing writable folder, or leave as your home directory.
+  states: {coordinate: [448, 144], rotation: 0, state: enabled}
+- name: capture_path
+  id: variable
+  parameters:
+    value: >-
+      str(pathlib.Path(output_dir) / ('usrp_' + capture_label + '_' +
+      datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%SZ') +
+      '_' + uuid.uuid4().hex[:8] + '.cf32'))
+    comment: Each run creates a new timestamped file.
+  states: {coordinate: [640, 144], rotation: 0, state: enabled}
+- name: filename_imports
+  id: import
+  parameters:
+    imports: import datetime, pathlib, uuid
+  states: {coordinate: [24, 264], rotation: 0, state: enabled}
+- name: fft_window_import
+  id: import
+  parameters:
+    imports: from gnuradio.fft import window
+  states: {coordinate: [360, 264], rotation: 0, state: enabled}
+- name: usrp_receiver
+  id: uhd_usrp_source
+  parameters:
+    type: fc32
+    otw: ''
+    dev_addr: device_addr
+    nchan: '1'
+    num_mboards: '1'
+    samp_rate: samp_rate
+    center_freq0: center_freq
+    gain0: rx_gain
+    gain_type0: default
+    rx_agc0: Disabled
+    ant0: rx_antenna
+    bw0: '0'
+  states: {coordinate: [24, 384], rotation: 0, state: enabled}
+- name: capture_length
+  id: blocks_head
+  parameters:
+    type: complex
+    vlen: '1'
+    num_items: int(samp_rate * capture_seconds)
+  states: {coordinate: [360, 384], rotation: 0, state: enabled}
+- name: raw_iq_file
+  id: blocks_file_sink
+  parameters:
+    type: complex
+    vlen: '1'
+    file: capture_path
+    append: 'False'
+    unbuffered: 'False'
+  states: {coordinate: [640, 384], rotation: 0, state: enabled}
+- name: rx_monitor
+  id: qtgui_sink_x
+  parameters:
+    type: complex
+    name: '"USRP RX monitor"'
+    fftsize: '1024'
+    wintype: window.WIN_BLACKMAN_hARRIS
+    fc: center_freq
+    bw: samp_rate
+    rate: '5'
+    showrf: 'True'
+    plotfreq: 'True'
+    plotwaterfall: 'True'
+    plottime: 'True'
+    plotconst: 'False'
+    showports: 'False'
+  states: {coordinate: [360, 540], rotation: 0, state: enabled}
+
+connections:
+- [usrp_receiver, '0', capture_length, '0']
+- [capture_length, '0', raw_iq_file, '0']
+- [usrp_receiver, '0', rx_monitor, '0']
+
+metadata:
+  file_format: 1

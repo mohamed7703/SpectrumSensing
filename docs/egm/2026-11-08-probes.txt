@@ -1,0 +1,3 @@
+broadcast: {'pfa': 3.0, 'pd': 3.0, 'accuracy': 0.6666666666666666, 'threshold': 0.5, 'n_h0': 1, 'n_h1': 2, 'false_alarms': 3, 'correct_detections': 6}
+int16_energy: [-25536.]
+skips: [{'message': 'collection skipped'}]

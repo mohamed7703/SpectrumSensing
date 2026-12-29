@@ -8,6 +8,8 @@ The work studies the methodology in [Deep Learning-Based Spectrum Sensing for Co
 
 ## Start here
 
+- [Train our network on our own dataset, step by step](docs/TRAIN_STEP_BY_STEP.md)
+- [What's in our sensing dataset](docs/datasets/sensing_dataset_v1.md)
 - [Pre-USRP decision brief and measured calibration results](docs/calibration/SUPERVISOR_BRIEF.md)
 - [NI USRP-2920 lab handoff and offline replay](docs/calibration/usrp-2920/README.md)
 - [Prior-work and novelty comparison](literature/novelty-comparison.md)

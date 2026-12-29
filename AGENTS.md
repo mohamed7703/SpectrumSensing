@@ -45,6 +45,7 @@ The root guide's links to task-specific workflows follow the pattern in the [flo
 - `/external/` — Local upstream tools described in [external/README.md](external/README.md)
 
 ## State & Memory
+- For EGM review tracking, read `docs/egm/README.md` and `.agents/board/backlog/R008-egm-review.md`. Keep unresolved findings open until repair evidence is recorded.
 - **ALWAYS** read `.agents/memory/state.md` at the start of every session.
 - **ALWAYS** update `.agents/memory/state.md` after completing a milestone.
 - Check `.agents/board/` for current task status before starting new work.

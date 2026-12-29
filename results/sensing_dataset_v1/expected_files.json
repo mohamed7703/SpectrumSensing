@@ -1,0 +1,291 @@
+{
+ "recordings": {
+  "data/raw/2026-12-05_915MHz_sweep/captures/noise_915MHz_g30_r1.cfile": {
+   "bytes": 16000000,
+   "sha256": "bc3cd359e869a311506eb8241437e4f7f99eae08a9991861c430f5a56d6077c7"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/noise_915MHz_g30_r2.cfile": {
+   "bytes": 16000000,
+   "sha256": "cbd1cd1feb64cdf36242e6d957a8365b82d2abcee0378322463c48e714563212"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/noise_915MHz_g30_r3.cfile": {
+   "bytes": 16000000,
+   "sha256": "9e5fa41c9d4faf5732dd8e429d75b1aef167b281d1f436dbac890345e99988d2"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-10dBm_r1.cfile": {
+   "bytes": 16000000,
+   "sha256": "970b56c3635629060ef6583871e03441b144b4dea2c61dd723978a925705bc5c"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-28dBm_r1.cfile": {
+   "bytes": 16000000,
+   "sha256": "1d47a861c84988a1b3b096cc011b09dd5bda5d8f8ec50066e7dd1e41d7197d80"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-28dBm_r2.cfile": {
+   "bytes": 16000000,
+   "sha256": "8331963195c58952baa233fcbdbcafa90b0bd0d0de05d696f22edb328a9675ec"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-28dBm_r3.cfile": {
+   "bytes": 16000000,
+   "sha256": "067b431b6cab06885065bf7d32fb4fda39df6b81fb23f2f2b73215d41ca9baa8"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-29dBm_r1.cfile": {
+   "bytes": 16000000,
+   "sha256": "35b45343518513fcebe438b9f768c0bc1fb65e1bcf6b6648d385c009766f9574"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-29dBm_r2.cfile": {
+   "bytes": 16000000,
+   "sha256": "cd5ac8c27b7178a88d4321bcc018382d8366f26efc1e4c56b2134ec90e19b293"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-29dBm_r3.cfile": {
+   "bytes": 16000000,
+   "sha256": "572cbc684b77753856d5fe6244227840fed42c26e88269f769a878de38987d5f"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-30dBm_r1.cfile": {
+   "bytes": 16000000,
+   "sha256": "0395126d48af13493ab71a15b021ab8a8040f9d43e4ecd1dce536c65fb700572"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-30dBm_r2.cfile": {
+   "bytes": 16000000,
+   "sha256": "a377faebf02a910ce7234983db604e09db3d136a7ae7c9e64626bf126168d984"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-30dBm_r3.cfile": {
+   "bytes": 16000000,
+   "sha256": "3212f2fa813e20f42ce41bacbe7454b57a31eab7c7980a697673078e516037ce"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-31dBm_r1.cfile": {
+   "bytes": 16000000,
+   "sha256": "1bc995d6700787e00be789d860f660b84ad0f6b8b77d52184fd4e11eb4261f63"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-31dBm_r2.cfile": {
+   "bytes": 16000000,
+   "sha256": "2b92ca0bc8f7bcd6d0a454e8d18a2ec910203590bb907f94f2dec8267fc073e7"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-31dBm_r3.cfile": {
+   "bytes": 16000000,
+   "sha256": "df71042609de96bb8dca8480765c128175961332b8a6fcc7414b7cc316ba2167"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-32dBm_r1.cfile": {
+   "bytes": 16000000,
+   "sha256": "d4ff767b1121c4a8c4cc1e16597dd51bf3d01fd82973a94c15d5f4fc76838c00"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-32dBm_r2.cfile": {
+   "bytes": 16000000,
+   "sha256": "430de222ac87e89f1d5185e985094ba6ede7b10ac2c3d4d8070057b901e9d056"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-32dBm_r3.cfile": {
+   "bytes": 16000000,
+   "sha256": "56883340d2e27b070cbaf58720789708ab1e1ce0f1026331dbb4381589bcdc2a"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-33dBm_r1.cfile": {
+   "bytes": 16000000,
+   "sha256": "91bb21c52ed9f32c15bac4523179272134a3dfefaebdf5938c886855b0fa2390"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-33dBm_r2.cfile": {
+   "bytes": 16000000,
+   "sha256": "6582eef67d25be1d79e1c749a54c0d80e3fa0e7a77b67abebb120f916d51848a"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-33dBm_r3.cfile": {
+   "bytes": 16000000,
+   "sha256": "46ef3877d966cbfa97792220ffc40310b74cfcb735019c48b0b57d60aacc5f2a"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-34dBm_r1.cfile": {
+   "bytes": 16000000,
+   "sha256": "6e061fd14257f18babb74623fa4b4f4f65e49244a7180bf8e5322fe5ab9860fe"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-34dBm_r2.cfile": {
+   "bytes": 16000000,
+   "sha256": "f8007a462df22314d037fdae2246c64a79295c8b1b57143bc9c00b4ffc6b22aa"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-34dBm_r3.cfile": {
+   "bytes": 16000000,
+   "sha256": "079c628d1bfbb6e89c09b4e5345247f55b2e5b3dc6ea8d5b4594830ea400208c"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-35dBm_r1.cfile": {
+   "bytes": 16000000,
+   "sha256": "680ad05c4da3354555143be576b12b09205b867fba9fc171a8c780a1dbc8ab6c"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-35dBm_r2.cfile": {
+   "bytes": 16000000,
+   "sha256": "b4d1fd5b97572d1e77ddfbf160053c1c88d0e46fd7b354c57442c81e31577adf"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-35dBm_r3.cfile": {
+   "bytes": 16000000,
+   "sha256": "0b74408ae502db1667ad9487152fc096bebe4a68d57377127578f9d82c794e98"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-36dBm_r1.cfile": {
+   "bytes": 16000000,
+   "sha256": "0d731943fdcb7faff3093e74a42a82dff5eb012b0472bd24667a9e9be279b591"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-36dBm_r2.cfile": {
+   "bytes": 16000000,
+   "sha256": "9e8a2a1231380bbacb5cee5e650204ebf3bf6c7e8c766b5a50c2cb4d912a15c8"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-36dBm_r3.cfile": {
+   "bytes": 16000000,
+   "sha256": "bba6d64fbedca8b3585cd658f777e8ab6a6ebb820c3c9459e1aef0231f06d27a"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-37dBm_r1.cfile": {
+   "bytes": 16000000,
+   "sha256": "4c66aee35cebaf8e6d8d34468a739a9cdccd18e7eb88ca2291d79848670b0db5"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-37dBm_r2.cfile": {
+   "bytes": 16000000,
+   "sha256": "0c154aed5e9777d78849470fe6b951127893a31e5540b6797728b5708fa0704b"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-37dBm_r3.cfile": {
+   "bytes": 16000000,
+   "sha256": "e88cd46261a59a7e1d5da67d15daaf442ecc70a2d4a3858888a14e31ff7a96a0"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-38dBm_r1.cfile": {
+   "bytes": 16000000,
+   "sha256": "45dc098ea58b2480bb270e4284d6fd2dd553159a4d804c676113b46b73732ab3"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-38dBm_r2.cfile": {
+   "bytes": 16000000,
+   "sha256": "4faae224d39761e166b6e62a6c630862ffb5ccf88f95da839cdd6962e0bf9948"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-38dBm_r3.cfile": {
+   "bytes": 16000000,
+   "sha256": "3f06b394ca4aba5193a4b82f5dd2d5ec450372acab65dd94b95083f92d5d1afb"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-39dBm_r1.cfile": {
+   "bytes": 16000000,
+   "sha256": "0c631954715e685611dfd28a2b24d4594fa808fdb6ab15ccb30dfeffad9f59e6"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-39dBm_r2.cfile": {
+   "bytes": 16000000,
+   "sha256": "aca9faa8671cf27767d0dcb5c7653fedddddbbfda4f5bbac8959c87246846cdb"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-39dBm_r3.cfile": {
+   "bytes": 16000000,
+   "sha256": "b3ddffe7017a9886a2617a7390941e8a967bd61716c32fe3e18ad9a09750c965"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-40dBm_r1.cfile": {
+   "bytes": 16000000,
+   "sha256": "5d6aed12c1f622b0167cf426e13bb53425c4f84dc577fcab80643b00f5434b37"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-40dBm_r2.cfile": {
+   "bytes": 16000000,
+   "sha256": "d6f437f95d218d6f3e95b28a93a0d71abc091b24182f60e64a9def113c85b237"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-40dBm_r3.cfile": {
+   "bytes": 16000000,
+   "sha256": "7eef2895ce982749a115513408871ad03fb212b747b6490ba144f026e51a1985"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-41dBm_r1.cfile": {
+   "bytes": 16000000,
+   "sha256": "07e0635fae5bbef3e30f404011e22589681630c3ceae02c4acfa966c3d829ddb"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-41dBm_r2.cfile": {
+   "bytes": 16000000,
+   "sha256": "73ccf75fddb9b694203ee295c95656eec203de77d5c7020502ad3c96c1825be1"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-41dBm_r3.cfile": {
+   "bytes": 16000000,
+   "sha256": "32555c0d28ad703685d80285951566a75c3db122b16fc4358d5d67c3d2c36ae8"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-42dBm_r1.cfile": {
+   "bytes": 16000000,
+   "sha256": "5b5ff73edc8c38c5794c8cdcdd13b3b4d7142519b5178f0dbe986df9651a442b"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-42dBm_r2.cfile": {
+   "bytes": 16000000,
+   "sha256": "27e80ad925fd60a60ec2a04736c0ed087c54ad68d4fbabddddb08cc07bac228e"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/captures/sig_915MHz_g30_gen-42dBm_r3.cfile": {
+   "bytes": 16000000,
+   "sha256": "56b1a1580016d06e7ffa89641835f939bf722db06e16fac6e63e1990b70c64c9"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/repeat_gen-35dBm/sig_915MHz_g30_gen-35dBm_r1.cfile": {
+   "bytes": 16000000,
+   "sha256": "050aeca21587818044d6890df366aaf083db9c88ed3a2a692de2569b0dae93db"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/repeat_gen-35dBm/sig_915MHz_g30_gen-35dBm_r10.cfile": {
+   "bytes": 16000000,
+   "sha256": "8c202320412dbad47479358dfdfa42e37e530a3caa6324af49c3b292183142ee"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/repeat_gen-35dBm/sig_915MHz_g30_gen-35dBm_r2.cfile": {
+   "bytes": 16000000,
+   "sha256": "d6e99f60b2e0a4b70392c465aefe61cd5d09f0a0e863d24702deb45847fc54a5"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/repeat_gen-35dBm/sig_915MHz_g30_gen-35dBm_r3.cfile": {
+   "bytes": 16000000,
+   "sha256": "f61730a4d5219e2a536f5c2b0cddcc3f306bc34676814e383378d917671ff667"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/repeat_gen-35dBm/sig_915MHz_g30_gen-35dBm_r4.cfile": {
+   "bytes": 16000000,
+   "sha256": "c1b0807980ee8d53eaf60e301c7764e4338f063265e39fef414617e35b2bc213"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/repeat_gen-35dBm/sig_915MHz_g30_gen-35dBm_r5.cfile": {
+   "bytes": 16000000,
+   "sha256": "8ce27c7bf33e49ed7daf86408bfa80ff9539de4cb8fa3198028753bf6a4611bb"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/repeat_gen-35dBm/sig_915MHz_g30_gen-35dBm_r6.cfile": {
+   "bytes": 16000000,
+   "sha256": "563dadc27aefddd7e500f6bc1ed4ecee6ceabaeeff097fa4cce20b8ad9de6b46"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/repeat_gen-35dBm/sig_915MHz_g30_gen-35dBm_r7.cfile": {
+   "bytes": 16000000,
+   "sha256": "ef356809f7d3618897c535595398abe8dae115e6d4ea1af0e917aae515ac76f8"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/repeat_gen-35dBm/sig_915MHz_g30_gen-35dBm_r8.cfile": {
+   "bytes": 16000000,
+   "sha256": "ed3ed84bc99b89d07b0f1dfa28edfc92925309590c312a9b605b7b3fb824c9a4"
+  },
+  "data/raw/2026-12-05_915MHz_sweep/repeat_gen-35dBm/sig_915MHz_g30_gen-35dBm_r9.cfile": {
+   "bytes": 16000000,
+   "sha256": "a8c74a52e3a9585f8339c67eb743bced3c27bb01bcce142bd1191bb095f97717"
+  }
+ },
+ "long_recording": {
+  "data/raw/2026-11-21_ambient_tx_off/ampient_turned_off.iq": {
+   "bytes": 1855763448,
+   "sha256": "9f637ae161606ecd6f17284902597867ebef877f48fae5a8172e70449fc34be1"
+  }
+ },
+ "radioml": {
+  "data/raw/radioml_clean/radioml_clean_iq.npy": {
+   "bytes": 462422144,
+   "sha256": "4cea650e1ec9525432180be908735a5159a8fa982b879016af390095d5e588b4"
+  },
+  "data/raw/radioml_clean/radioml_clean_labels.csv": {
+   "bytes": 4832594,
+   "sha256": "04c29ff4f0d358ee87831b3f7bb39e1f05f2f01e78f35e66873b5393315bb2a4",
+   "lines": 112897
+  }
+ },
+ "slice_labels": {
+  "data/processed/2026-12-05_915MHz_sweep/frame_snr.csv": {
+   "bytes": 9028454,
+   "sha256": "b54c5bab81376af5658f2675c18e6b484b4df2d3e1d26f3172782dfbd3e87795",
+   "lines": 115228
+  }
+ },
+ "dataset": {
+  "data/processed/sensing_dataset_v1/iq_exam.npy": {
+   "bytes": 182452352,
+   "sha256": "a389155995d8934d8060fef4f0699087efbfc97dbfee230be883cc623cc62a83"
+  },
+  "data/processed/sensing_dataset_v1/iq_final.npy": {
+   "bytes": 44159104,
+   "sha256": "04bd35b2d88229ccba82222c5a070c84c253014d124d997356c64447c42fb00a"
+  },
+  "data/processed/sensing_dataset_v1/iq_learn.npy": {
+   "bytes": 553648256,
+   "sha256": "47315b1680c80fec1ac073c4f944128ee661cdd210693ff37886a702647d5791"
+  },
+  "data/processed/sensing_dataset_v1/iq_line.npy": {
+   "bytes": 94371968,
+   "sha256": "74f92769494b695c3c0fa26c3a1725b55dd53bb019517dcce13e055505353064"
+  },
+  "data/processed/sensing_dataset_v1/iq_tune.npy": {
+   "bytes": 94371968,
+   "sha256": "e3a19d5e7b6d0851822b45d8a71e0e2de3d2a67cf78af736c88663e202cbf8e4"
+  },
+  "data/processed/sensing_dataset_v1/labels.csv": {
+   "bytes": 14749737,
+   "sha256": "74c1c75936a6c01b19edfa7f1a1fecaa763da32f0acd7bb27bdf595adb038332",
+   "lines": 236574
+  }
+ }
+}

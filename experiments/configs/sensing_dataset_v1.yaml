@@ -1,0 +1,34 @@
+# Recipe for our own spectrum-sensing dataset. Built by scripts/build_sensing_dataset.py
+name: sensing_dataset_v1
+seed: 20261229
+
+air:                      # real empty air: the free slices, and the background of the busy ones
+  path: data/raw/2026-11-21_ambient_tx_off/ampient_turned_off.iq
+  first_slice: 1          # slice 0 holds the receiver's start-up spike
+  gap_slices: 240         # left out between parts
+  frequency_hz: 915000000 # these three were reported by the lab, not stored in the file
+  sample_rate_hz: 1000000
+  gain_db: 10
+
+signals:                  # clean RadioML 2018.01A frames, CC BY-NC-SA 4.0
+  folder: data/raw/radioml_clean
+  snr_db: [-20, -18, -16, -14, -12, -10, -8, -6, -4, -2, 0, 2, 4, 6, 8, 10]
+  per_kind_and_strength: {learn: 176, tune: 30, line: 30, exam: 58}
+  max_shift: 0.375        # furthest a signal is moved from the centre, in cycles per sample
+
+fades:                    # how fast real signals rose and fell; these recordings are not in the final exam
+  labels: data/processed/2026-12-05_915MHz_sweep/frame_snr.csv
+  files:
+    - captures/sig_915MHz_g30_gen-29dBm_r1.cfile
+    - captures/sig_915MHz_g30_gen-29dBm_r2.cfile
+    - captures/sig_915MHz_g30_gen-28dBm_r3.cfile
+  span: 16                # slices over which each rate of change is measured
+
+final:                    # real signals received over antennas, never mixed
+  captures: data/raw/2026-12-05_915MHz_sweep
+  labels: data/processed/2026-12-05_915MHz_sweep/frame_snr.csv
+  snr_edges_db: [-15, -10, -5, 0, 5, 10]
+  per_group: 1000
+  frequency_hz: 915000000
+  sample_rate_hz: 1000000 # inferred from the recordings, not confirmed
+  gain_db: 30

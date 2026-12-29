@@ -7,7 +7,7 @@ This establishes executed computation; generalization requires separate data.
 import hashlib
 import json
 from pathlib import Path
-from typing import Any
+from typing import Any, Callable
 
 import numpy as np
 
@@ -41,7 +41,8 @@ class KerasSensingTrainer:
 
     def fit(self, x_train: np.ndarray, y_train: np.ndarray, x_val: np.ndarray,
             y_val: np.ndarray, *, run_directory: Path, epochs: int, batch_size: int,
-            patience: int, min_delta: float) -> list[dict]:
+            patience: int, min_delta: float,
+            on_epoch: Callable[[dict], None] | None = None) -> list[dict]:
         """Train on given arrays; select by validation BCE and preserve an exclusive run.
 
         Args:
@@ -51,6 +52,7 @@ class KerasSensingTrainer:
             epochs, batch_size: Positive training schedule values.
             patience: Positive number of validation epochs without improvement.
             min_delta: Nonnegative required validation BCE improvement.
+            on_epoch: Called with each epoch's history row once its checkpoint is saved.
 
         Exact duplicate checks do not establish independence of adjacent frames
         or common captures. Group/session provenance remains a caller requirement.
@@ -112,6 +114,8 @@ class KerasSensingTrainer:
                 self.model.save(checkpoint)
             else:
                 waiting += 1
+            if on_epoch is not None:
+                on_epoch(row)
             if waiting >= patience:
                 break
         self.model = tf.keras.models.load_model(checkpoint, compile=True, safe_mode=True)

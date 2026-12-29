@@ -1,0 +1,11 @@
+# Settings for training the project's own network on our dataset. Used by scripts/train_sensing_cnn.py
+dataset: data/processed/sensing_dataset_v1
+model: gap              # gap, batchnorm or baseline
+seed: 1
+epochs: 40              # the most it will run
+patience: 6             # stop after this many epochs without a better result on 'tune'
+min_delta: 0.0
+batch_size: 128
+learning_rate: {gap: 0.03, batchnorm: 0.01, baseline: 0.01}   # chosen on small samples, using 'tune' only
+optimizer: {name: SGD, momentum: 0.9, weight_decay: 0.0001}
+quick: {learn: 8192, tune: 2048, epochs: 2}   # --quick: only shows that everything works
